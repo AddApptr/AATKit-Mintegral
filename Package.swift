@@ -20,7 +20,7 @@ let package = Package(
     ],
     dependencies: [
         // Mark: Dependencies Begin
-        .package(url: "https://github.com/AddApptr/AATKit.git", exact: "3.19.0-beta1"),
+        .package(url: "https://github.com/AddApptr/AATKit.git", exact: "3.19.0"),
         // Mark: Dependencies End
     ],
     // Mark: Targets
@@ -45,48 +45,48 @@ let package = Package(
         // Mark: Binary Targets
         .binaryTarget(
             name: "AATMintegralAdapter",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0-beta1/AATMintegralAdapter.zip",
-            checksum: "f51c56b2dbf1db21f42e1752e9b4539f4721a47adcc536b1b123da77785de44a"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0/AATMintegralAdapter.zip",
+            checksum: "1c43d6b3678586b579bb1c16cf43932d7768a4d53cfee44572d1fe5c36a26970"
         ),
         .binaryTarget(
             name: "AATMTGSDKInterstitialVideo",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0-beta1/MTGSDKInterstitialVideo.zip",
-            checksum: "6847975e6d2fc55e6088b387acbb31c685d32151af410e7948fc3d3404a591ea"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0/MTGSDKInterstitialVideo.zip",
+            checksum: "6f81de07a96a595b7df27defc3403e4613673a489f194802765f471685e1e40f"
         ),
         .binaryTarget(
             name: "AATMTGSDKBanner",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0-beta1/MTGSDKBanner.zip",
-            checksum: "b22fcd4f9fa075763ef891309484eeae11b0602684b73b2d93f26322ba7170a3"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0/MTGSDKBanner.zip",
+            checksum: "19d0a929a009a11e1eb318d4b3f374423be03c4d98f05a1cc422105e00d027ea"
         ),
         .binaryTarget(
             name: "AATMTGSDKBidding",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0-beta1/MTGSDKBidding.zip",
-            checksum: "908c5b0a53035c87847d4068618c16a9edd2da8c7fab42c3830cebd55898e1a0"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0/MTGSDKBidding.zip",
+            checksum: "69c2999710aea9866c82be26c3499109d2904e65d0b2f431afd9a4111a252831"
         ),
         .binaryTarget(
             name: "AATMTGSDKReward",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0-beta1/MTGSDKReward.zip",
-            checksum: "f0d5b3634a5c77f8f066e51a14de7c591832f200aeca6b260c410ff64d2dd092"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0/MTGSDKReward.zip",
+            checksum: "c15d687e349726bc3ce52eec5d5c8acc4106b30977d86f1b3d436141359217c9"
         ),
         .binaryTarget(
             name: "AATMTGSDKNativeAdvanced",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0-beta1/MTGSDKNativeAdvanced.zip",
-            checksum: "6d9b2ddb19dcd75d3502a167a9486385947efed08d0dfcc81349a91bb2aa664d"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0/MTGSDKNativeAdvanced.zip",
+            checksum: "428c2a59c9e6b1ec87b034e59cd2f598466efe0e3fdee34b82db03571c795560"
         ),
         .binaryTarget(
             name: "AATMTGSDKSplash",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0-beta1/MTGSDKSplash.zip",
-            checksum: "48d6be9bd42069a68ff50f6f331585f6c2f17e3f7d770f2a10a1798226e7ca3c"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0/MTGSDKSplash.zip",
+            checksum: "2ab8d558fa1feebdbb510266c32f9e050156cf16601055e68a8d7e0adfad0cc9"
         ),
         .binaryTarget(
             name: "AATMTGSDKNewInterstitial",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0-beta1/MTGSDKNewInterstitial.zip",
-            checksum: "3cd884c2980d48011d4fb6ad2c5c1214299c3dcbf3e70895a347c76334cfb4f5"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0/MTGSDKNewInterstitial.zip",
+            checksum: "8bc2b1beab68c961db78d2589772e5bd45763390a45f6bb70cd2adca7517dd52"
         ),
         .binaryTarget(
             name: "AATMTGSDK",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0-beta1/MTGSDK.zip",
-            checksum: "83dd5f39437b563df85c26475b2fc21fd3fde794b9c34dc0d020501c5bfc1353"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0/MTGSDK.zip",
+            checksum: "6c35412cfd689d3f87efd710bc505243bc6c4d959bd1d6e9efe21f2a9da88b1d"
         ),
     ]
 )
